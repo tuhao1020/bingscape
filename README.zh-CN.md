@@ -1,6 +1,6 @@
 # BingScape
 
-[简体中文](README.zh-CN.md) | [English](README.en.md)
+[简体中文](README.zh-CN.md) | [English](README.md)
 
 BingScape 将必应每日壁纸带到你的桌面。它会自动下载每日精选图片并设置为桌面背景，也提供本地图库，方便浏览和重新应用已保存的壁纸。
 
