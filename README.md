@@ -1,5 +1,7 @@
 # BingScape
 
+[简体中文](README.zh-CN.md) | [English](README.en.md)
+
 BingScape brings Bing’s daily wallpapers to your desktop. It automatically downloads the featured image and can set it as your wallpaper, with a gallery for browsing and reapplying saved images.
 
 ## Features
