@@ -6,7 +6,7 @@ BingScape brings Bing’s daily wallpapers to your desktop. It automatically dow
 
 ![screenshot](./assets/screenshot-en.png)
 
-## Features
+
 
 ## Features
 
