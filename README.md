@@ -19,6 +19,7 @@ BingScape brings Bing’s daily wallpapers to your desktop. It automatically dow
 - **Share cards & AirDrop:** Generate share cards with the wallpaper title and credit, copy the card or original image to your clipboard, or send via AirDrop on macOS.
 - **Flexible storage & quiet periods:** Customize or migrate your save folder, apply wallpapers without saving, or pause automatic changes temporarily after picking a wallpaper manually while daily images keep downloading.
 - **Flexible settings:** Choose 4K UHD (with 1080p fallback) or 1080p resolution, switch between 6 Bing regions, and launch automatically when you sign in.
+- **Multi-monitor & multi-desktop support:** Works across multiple displays and updates wallpapers across multiple desktop spaces.
 - **Automatic updates:** Check for signed updates and install them directly from the app.
 - **Multiple languages:** English, Simplified Chinese, and Traditional Chinese (follows your system language by default).
 - Available for macOS and Windows.
